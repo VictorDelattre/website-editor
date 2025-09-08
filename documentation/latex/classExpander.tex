@@ -1,0 +1,112 @@
+\hypertarget{classExpander}{}\doxysection{Expander Class Reference}
+\label{classExpander}\index{Expander@{Expander}}
+
+
+The \doxylink{classExpander}{Expander} class represents a button that expands and collapses a tree widget item.  
+
+
+
+
+Inheritance diagram for Expander\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=163pt]{classExpander__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Expander\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=163pt]{classExpander__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classExpander_afffa73d730fe6e5540177b07e3fe6492}{Expander}} (QString const \&, uint, QTree\+Widget $\ast$)
+\item 
+\mbox{\hyperlink{classExpander_a7945493243f4b1f27fc29a2f27f5d199}{Expander}} (QString const \&, uint, QTree\+Widget\+Item $\ast$, QTree\+Widget $\ast$)
+\item 
+\Hypertarget{classExpander_a1cb265b9f0a8cd25025810a20fa1dc9e}\label{classExpander_a1cb265b9f0a8cd25025810a20fa1dc9e} 
+{\bfseries Expander} (\mbox{\hyperlink{classExpander}{Expander}} const \&)=delete
+\item 
+\Hypertarget{classExpander_ad67757fbfbcf43d2c248c047fbee77df}\label{classExpander_ad67757fbfbcf43d2c248c047fbee77df} 
+{\bfseries Expander} (\mbox{\hyperlink{classExpander}{Expander}} \&\&)=delete
+\item 
+\Hypertarget{classExpander_a7a5e98a15cb4de249b55f5b26cc42496}\label{classExpander_a7a5e98a15cb4de249b55f5b26cc42496} 
+\mbox{\hyperlink{classExpander}{Expander}} \& {\bfseries operator=} (\mbox{\hyperlink{classExpander}{Expander}} const \&)=delete
+\item 
+\Hypertarget{classExpander_a6f11ce07f9621f08d7e1f5b4773ba971}\label{classExpander_a6f11ce07f9621f08d7e1f5b4773ba971} 
+\mbox{\hyperlink{classExpander}{Expander}} \& {\bfseries operator=} (\mbox{\hyperlink{classExpander}{Expander}} \&\&)=delete
+\item 
+void \mbox{\hyperlink{classExpander_a97bae01004f7202f5b34e51e95d13a61}{add\+Widget}} (QWidget $\ast$)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classExpander}{Expander} class represents a button that expands and collapses a tree widget item. 
+
+The \doxylink{classExpander}{Expander} class is used to create a button that can expand and collapse a tree widget item. It provides functionality for adding widgets to the expanded view and rotating the icon based on the expanded or collapsed state. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classExpander_afffa73d730fe6e5540177b07e3fe6492}\label{classExpander_afffa73d730fe6e5540177b07e3fe6492} 
+\index{Expander@{Expander}!Expander@{Expander}}
+\index{Expander@{Expander}!Expander@{Expander}}
+\doxysubsubsection{\texorpdfstring{Expander()}{Expander()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Expander\+::\+Expander (\begin{DoxyParamCaption}\item[{QString const \&}]{text,  }\item[{uint}]{max\+Col,  }\item[{QTree\+Widget $\ast$}]{tree\+Widget }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs an \doxylink{classExpander}{Expander} object with the given {\ttfamily text}, {\ttfamily max\+Col}, and {\ttfamily tree\+Widget}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & The text to be displayed on the button. \\
+\hline
+{\em max\+Col} & The maximum number of columns for the expanded view. \\
+\hline
+{\em tree\+Widget} & The tree widget to which the \doxylink{classExpander}{Expander} button belongs. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classExpander_a7945493243f4b1f27fc29a2f27f5d199}\label{classExpander_a7945493243f4b1f27fc29a2f27f5d199} 
+\index{Expander@{Expander}!Expander@{Expander}}
+\index{Expander@{Expander}!Expander@{Expander}}
+\doxysubsubsection{\texorpdfstring{Expander()}{Expander()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Expander\+::\+Expander (\begin{DoxyParamCaption}\item[{QString const \&}]{text,  }\item[{uint}]{max\+Col,  }\item[{QTree\+Widget\+Item $\ast$}]{tree\+Widget\+Item,  }\item[{QTree\+Widget $\ast$}]{tree\+Widget }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs an \doxylink{classExpander}{Expander} object with the given {\ttfamily text}, {\ttfamily max\+Col}, {\ttfamily tree\+Widget\+Item}, and {\ttfamily tree\+Widget}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & The text to be displayed on the button. \\
+\hline
+{\em max\+Col} & The maximum number of columns for the expanded view. \\
+\hline
+{\em tree\+Widget\+Item} & The tree widget item to which the \doxylink{classExpander}{Expander} button belongs. \\
+\hline
+{\em tree\+Widget} & The tree widget to which the \doxylink{classExpander}{Expander} button and item belong. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classExpander_a97bae01004f7202f5b34e51e95d13a61}\label{classExpander_a97bae01004f7202f5b34e51e95d13a61} 
+\index{Expander@{Expander}!addWidget@{addWidget}}
+\index{addWidget@{addWidget}!Expander@{Expander}}
+\doxysubsubsection{\texorpdfstring{addWidget()}{addWidget()}}
+{\footnotesize\ttfamily void Expander\+::add\+Widget (\begin{DoxyParamCaption}\item[{QWidget $\ast$}]{widget }\end{DoxyParamCaption})}
+
+Adds a widget to the expanded view of the \doxylink{classExpander}{Expander}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em widget} & The widget to be added to the expanded view. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/\+Edit\+Menu/Expander.\+hpp\item 
+sources/\+Edit\+Menu/Expander.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,138 @@
+<!DOCTYPE html
+    PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title>HTML5 Elements Overview</title>
+        <link rel="stylesheet" type="text/css" href="css/classic-warm.css" />
+    </head>
+    <body>
+        <header>
+            <h1>HTML5 Elements Overview</h1>
+            <nav>
+                <ul>
+                    <li><a href="#section1">Text Elements</a></li>
+                    <li><a href="#section2">Form Elements</a></li>
+                    <li><a href="#section3">Media Elements</a></li>
+                    <li><a href="#section4">Other Elements</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="section1">
+                <h2>Text Elements</h2>
+                <p>This is a paragraph.</p>
+                <p><strong>This is a strong text.</strong></p>
+                <p><em>This is an emphasized text.</em></p>
+                <p><mark>This is a highlighted text.</mark></p>
+                <p><del>This is a deleted text.</del></p>
+                <p><ins>This is an inserted text.</ins></p>
+                <p><sub>This is a subscript text.</sub></p>
+                <p><sup>This is a superscript text.</sup></p>
+                <p><abbr title="Hypertext Markup Language">HTML</abbr></p>
+                <p><address>123 Main St, Anytown USA</address></p>
+                <blockquote>
+                    <p>This is a blockquote.</p>
+                </blockquote>
+                <p><cite>This is a citation.</cite></p>
+                <p><code>This is computer code.</code></p>
+                <p><kbd>This is keyboard input.</kbd></p>
+                <p><samp>This is sample output from a computer program.</samp></p>
+                <p><var>This is a variable.</var></p>
+                <p><time datetime="2023-05-08">May 8, 2023</time></p>
+                <p><a href="#">This is a link.</a></p>
+                <pre>This is preformatted text.</pre>
+            </section>
+            <section id="section2">
+                <h2>Form Elements</h2>
+                <form>
+                    <label for="input-text">Input Text:</label>
+                    <input type="text" id="input-text" name="input-text"/><br />
+                    <label for="input-password">Input Password:</label>
+                    <input type="password" id="input-password" name="input-password"/><br />
+                    <label for="input-email">Input Email:</label>
+                    <input type="email" id="input-email" name="input-email"/><br />
+                    <label for="input-url">Input URL:</label>
+                    <input type="url" id="input-url" name="input-url"/><br />
+                    <label for="input-tel">Input Telephone:</label>
+                    <input type="tel" id="input-tel" name="input-tel"/><br />
+                    <label for="input-number">Input Number:</label>
+                    <input type="number" id="input-number" name="input-number"/><br />
+                    <label for="input-range">Input Range:</label>
+                    <input type="range" id="input-range" name="input-range"/><br />
+                    <label for="input-date">Input Date:</label>
+                    <input type="date" id="input-date" name="input-date"/><br />
+                    <label for="input-time">Input Time:</label>
+                    <input type="time" id="input-time" name="input-time"/><br />
+                </form>
+            </section>
+            <section id="section3">
+                <h2>Media Elements</h2>
+                <h3>Audio</h3>
+                <audio controls="controls">
+                    <source src="https://www.w3schools.com/html/horse.ogg" type="audio/ogg"/>
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg"/>
+                    Your browser does not support the audio element.
+                </audio>
+                <h3>Video</h3>
+                <video controls="controls" width="320">
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"/>
+                    <source src="https://www.w3schools.com/html/mov_bbb.ogg" type="video/ogg"/>
+                    Your browser does not support the video tag.
+                </video>
+                <h3>Canvas</h3>
+                <canvas id="myCanvas" width="200" height="100" style="border:1px solid #000000;"></canvas>
+            </section>
+            <section id="section4">
+                <h2>Form Elements</h2>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Personal Information:</legend>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name"/><br />
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email"/><br />
+                        <label for="birthday">Birthday:</label>
+                        <input type="date" id="birthday" name="birthday"/><br />
+                        <label for="favcolor">Favorite color:</label>
+                        <input type="color" id="favcolor" name="favcolor"/><br />
+                        <label for="bio">Biography:</label><br />
+                        <textarea id="bio" name="bio" rows="5" cols="50"></textarea><br />
+                        <label for="country">Country:</label>
+                        <select id="country" name="country">
+                            <option value="usa">USA</option>
+                            <option value="canada">Canada</option>
+                            <option value="mexico">Mexico</option>
+                        </select><br />
+                        <input type="submit" value="Submit"/>
+                    </fieldset>
+                </form>
+            </section>
+            <section id="section5">
+                <h2>Other Elements</h2>
+                <h3>Meter</h3>
+                <meter value="75" min="0" max="100">75%</meter>
+                <h3>Progress</h3>
+                <progress value="70" max="100"></progress>
+                <h3>Details and Summary</h3>
+                <details>
+                    <summary>Click to see more information</summary>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec euismod magna vitae faucibus malesuada. Nullam a justo quis risus maximus ullamcorper. Aenean auctor interdum nisi sit amet molestie. Donec ultrices mauris mauris, a ultrices sapien iaculis in. Sed interdum odio id leo congue viverra. Curabitur laoreet ante eget dolor bibendum feugiat. Nulla facilisi. Fusce nec consequat mauris, id dapibus mauris. </p>
+                    <menu>
+                        <menuitem label="Home"></menuitem>
+                        <menuitem label="Products"></menuitem>
+                        <menuitem label="Contact"></menuitem>
+                    </menu>
+                    <dialog id="dialog">
+                        <p>Dialog content goes here</p>
+                        <button>Close</button>
+                    </dialog>
+                    <button onclick="document.getElementById('dialog').showModal();">Show Dialog</button><br />
+                </details>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2023 My HTML5 Page. All rights reserved.</p>
+        </footer>
+    </body>
+</html>	

@@ -1,0 +1,40 @@
+\hypertarget{ExpanderPanel_8hpp_source}{}\doxysection{Expander\+Panel.\+hpp}
+\label{ExpanderPanel_8hpp_source}\index{includes/EditMenu/ExpanderPanel.hpp@{includes/EditMenu/ExpanderPanel.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ EXPANDERPANEL\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ EXPANDERPANEL\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElementPreview}{ElementPreview}};}
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}};}
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classExpander}{Expander}};}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ :\ \textcolor{keyword}{public}\ QTreeWidget}
+\DoxyCodeLine{00012\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}*,\ QWidget*\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}(\mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}(\mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \&\ operator=(\mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \&\ operator=(\mbox{\hyperlink{classExpanderPanel}{ExpanderPanel}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classExpanderPanel}{\string~ExpanderPanel}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00024\ \ \ \ \ QPixmap\ iconPixmap(QString\ \textcolor{keyword}{const}\&)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ addElementPreview(\mbox{\hyperlink{classExpander}{Expander}}*,\ QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&,\ QPixmap\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00027\ \textcolor{comment}{//\ \ \ \ void\ populateExpander(Expander*,\ QVector<QVector<QString>>);}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ addExpanders();}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ *\_websiteEditor;}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

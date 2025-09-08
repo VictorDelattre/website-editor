@@ -1,0 +1,118 @@
+\hypertarget{classMenuWidget}{}\doxysection{Menu\+Widget Class Reference}
+\label{classMenuWidget}\index{MenuWidget@{MenuWidget}}
+
+
+The \doxylink{classMenuWidget}{Menu\+Widget} class represents a custom menu widget.  
+
+
+
+
+Inheritance diagram for Menu\+Widget\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classMenuWidget__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Menu\+Widget\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classMenuWidget__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMenuWidget_a6504ecbcd1fc36c204f4a91b97116f04}\label{classMenuWidget_a6504ecbcd1fc36c204f4a91b97116f04} 
+void {\bfseries close} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMenuWidget_ada181d4d3bec4f2bd631378c133cca59}{Menu\+Widget}} (QString const \&, \mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$, QWidget $\ast$=nullptr)
+\item 
+\Hypertarget{classMenuWidget_a2766e5d5840458c07ef810e2206fb59b}\label{classMenuWidget_a2766e5d5840458c07ef810e2206fb59b} 
+{\bfseries Menu\+Widget} (\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} const \&)=delete
+\item 
+\Hypertarget{classMenuWidget_a9e22c5add3302a9acadf03c7544b8368}\label{classMenuWidget_a9e22c5add3302a9acadf03c7544b8368} 
+{\bfseries Menu\+Widget} (\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} \&\&)=delete
+\item 
+\Hypertarget{classMenuWidget_aaaef22335ea4226b25ccb3288748a849}\label{classMenuWidget_aaaef22335ea4226b25ccb3288748a849} 
+\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} \& {\bfseries operator=} (\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} const \&)=delete
+\item 
+\Hypertarget{classMenuWidget_aa9ff383c132a5f151dee27e81bc2775f}\label{classMenuWidget_aa9ff383c132a5f151dee27e81bc2775f} 
+\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} \& {\bfseries operator=} (\mbox{\hyperlink{classMenuWidget}{Menu\+Widget}} \&\&)=delete
+\item 
+\mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$ \mbox{\hyperlink{classMenuWidget_ae92626e6282a861b8dc3f507637ae1ca}{main\+Window}} () const
+\item 
+QForm\+Layout $\ast$ \mbox{\hyperlink{classMenuWidget_ac2f7445046710fb613da4bbb8d21718d}{form\+Layout}} () const
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMenuWidget_a8c3fe3dd098e5f5870c8726e8fdcc8c0}\label{classMenuWidget_a8c3fe3dd098e5f5870c8726e8fdcc8c0} 
+\mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$ {\bfseries \+\_\+main\+Window}
+\item 
+\Hypertarget{classMenuWidget_a84e432d2923d998f3ce5052b8135bbe6}\label{classMenuWidget_a84e432d2923d998f3ce5052b8135bbe6} 
+QForm\+Layout $\ast$ {\bfseries \+\_\+form\+Layout}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classMenuWidget}{Menu\+Widget} class represents a custom menu widget. 
+
+The \doxylink{classMenuWidget}{Menu\+Widget} class provides a custom menu widget that can be used in the application\textquotesingle{}s main view. It displays a title and a form layout for organizing menu items. The widget is designed to be used within the \doxylink{classMainWindow}{Main\+Window} class. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMenuWidget_ada181d4d3bec4f2bd631378c133cca59}\label{classMenuWidget_ada181d4d3bec4f2bd631378c133cca59} 
+\index{MenuWidget@{MenuWidget}!MenuWidget@{MenuWidget}}
+\index{MenuWidget@{MenuWidget}!MenuWidget@{MenuWidget}}
+\doxysubsubsection{\texorpdfstring{MenuWidget()}{MenuWidget()}}
+{\footnotesize\ttfamily Menu\+Widget\+::\+Menu\+Widget (\begin{DoxyParamCaption}\item[{QString const \&}]{title,  }\item[{\mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$}]{main\+Window,  }\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs a \doxylink{classMenuWidget}{Menu\+Widget} object with the given {\ttfamily title}, {\ttfamily main\+Window}, and {\ttfamily parent}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em title} & The title of the menu widget. \\
+\hline
+{\em main\+Window} & A pointer to the \doxylink{classMainWindow}{Main\+Window} object. \\
+\hline
+{\em parent} & The parent widget. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMenuWidget_ac2f7445046710fb613da4bbb8d21718d}\label{classMenuWidget_ac2f7445046710fb613da4bbb8d21718d} 
+\index{MenuWidget@{MenuWidget}!formLayout@{formLayout}}
+\index{formLayout@{formLayout}!MenuWidget@{MenuWidget}}
+\doxysubsubsection{\texorpdfstring{formLayout()}{formLayout()}}
+{\footnotesize\ttfamily QForm\+Layout $\ast$ Menu\+Widget\+::form\+Layout (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+Returns the form layout used by the menu widget.
+
+\begin{DoxyReturn}{Returns}
+A pointer to the form layout. 
+\end{DoxyReturn}
+\Hypertarget{classMenuWidget_ae92626e6282a861b8dc3f507637ae1ca}\label{classMenuWidget_ae92626e6282a861b8dc3f507637ae1ca} 
+\index{MenuWidget@{MenuWidget}!mainWindow@{mainWindow}}
+\index{mainWindow@{mainWindow}!MenuWidget@{MenuWidget}}
+\doxysubsubsection{\texorpdfstring{mainWindow()}{mainWindow()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$ Menu\+Widget\+::main\+Window (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+Returns a pointer to the \doxylink{classMainWindow}{Main\+Window} object associated with the menu widget.
+
+\begin{DoxyReturn}{Returns}
+A pointer to the \doxylink{classMainWindow}{Main\+Window} object. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/\+Global/\+Menu\+Widget/Menu\+Widget.\+hpp\item 
+sources/\+Global/\+Menu\+Widget/Menu\+Widget.\+cpp\end{DoxyCompactItemize}

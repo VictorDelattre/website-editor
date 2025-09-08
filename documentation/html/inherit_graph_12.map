@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" title=" " alt="" coords="5,104,84,129"/>
+<area shape="rect" id="node2" href="$classApplicationInfoWidget.html" title="The ApplicationInfoWidget class represents a widget that displays application information." alt="" coords="140,5,307,31"/>
+<area shape="rect" id="node3" href="$classMainMenuCentralWidget.html" title="The MainMenuCentralWidget class represents the central widget of the main menu." alt="" coords="132,55,315,80"/>
+<area shape="rect" id="node4" href="$classMenuWidget.html" title="The MenuWidget class represents a custom menu widget." alt="" coords="171,104,275,129"/>
+<area shape="rect" id="node8" href="$classTemplatePanel.html" title="The TemplatePanel class represents a panel for displaying templates." alt="" coords="164,153,283,179"/>
+<area shape="rect" id="node9" href="$classWebsiteEditor.html" title="The WebsiteEditor class represents the website editing menu in the application." alt="" coords="167,203,280,228"/>
+<area shape="rect" id="node5" href="$classLoadProjectWidget.html" title="The LoadProjectWidget class represents a widget for loading projects." alt="" coords="363,55,507,80"/>
+<area shape="rect" id="node6" href="$classNewProjectWidget.html" title="The NewProjectWidget class represents a widget for creating a new project." alt="" coords="363,104,506,129"/>
+<area shape="rect" id="node7" href="$classSettingsWidget.html" title="The SettingsWidget class represents a widget for configuring application settings." alt="" coords="374,153,495,179"/>
+</map>

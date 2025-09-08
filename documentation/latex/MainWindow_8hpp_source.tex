@@ -1,0 +1,69 @@
+\hypertarget{MainWindow_8hpp_source}{}\doxysection{Main\+Window.\+hpp}
+\label{MainWindow_8hpp_source}\index{includes/MainWindow.hpp@{includes/MainWindow.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MAINWINDOW\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MAINWINDOW\_HPP}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}Global/ElementPreview.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCustomMenuBar}{CustomMenuBar}};}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}};}
+\DoxyCodeLine{00011\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCustomStyle}{CustomStyle}};}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}}\ :\ \textcolor{keyword}{public}\ QMainWindow}
+\DoxyCodeLine{00014\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classMainWindow}{MainWindow}}(\mbox{\hyperlink{classCustomStyle}{CustomStyle}}*,\ QWidget*\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}(\mbox{\hyperlink{classMainWindow}{MainWindow}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}(\mbox{\hyperlink{classMainWindow}{MainWindow}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ \&\ operator=(\mbox{\hyperlink{classMainWindow}{MainWindow}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ \&\ operator=(\mbox{\hyperlink{classMainWindow}{MainWindow}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{\string~MainWindow}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \ \ \ \ QString\ \mbox{\hyperlink{classMainWindow_a2f3d434787764c2b01859c6ef514726e}{applicationPath}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_ad54d137df8ef0e3dd5f865e0eae2b946}{setApplicationPath}}(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ Theme\ \mbox{\hyperlink{classMainWindow_a00234ffe633bb7b3ecbd59df40fb6554}{applicationTheme}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a01ce413586c60032b29528c02d2ea5a2}{setApplicationTheme}}(Theme);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_acbde08065ea391d8f366047321e5653e}{criticalError}}(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a7093a481f61ac3dfd682245aaf4c03fd}{newProject}}();}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a597a226a06b37cb5f8c436d35c9e82bb}{loadProject}}();}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a8dc32f64f9e07acc2b7f686386824ea1}{saveProject}}();}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_aa00775c975d0f63797232189175e77bb}{exportProject}}();}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a08a6736b4c03de0395a458088faf22de}{settings}}();}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_a5d3f8231e04505de3d2855d69b273b60}{setupMainMenu}}();}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainWindow_aade53f75979b020b0dd12e1b07f24d1a}{setupEditMenu}}(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ signals:}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ applicationStyleChanged();}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{void}\ setupDockWidgets();}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ setupApplicationStyle();}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{keywordtype}{void}\ clearAll();}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ *\_customStyle;}
+\DoxyCodeLine{00052\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ *\_websiteEditor;}
+\DoxyCodeLine{00053\ \ \ \ \ \mbox{\hyperlink{classCustomMenuBar}{CustomMenuBar}}\ *\_menuBar;}
+\DoxyCodeLine{00054\ \ \ \ \ QToolBar\ *\_toolBar;}
+\DoxyCodeLine{00055\ \ \ \ \ \mbox{\hyperlink{classElementPreview}{ElementPreview}}\ *\ \_elementpreview;}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \ \ QVector<QDockWidget*>\ \_dockWidgets;}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keyword}{static}\ QString\ \_applicationPath;}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keyword}{static}\ Theme\ \_applicationTheme;}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \};}
+\DoxyCodeLine{00062\ }
+\DoxyCodeLine{00063\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

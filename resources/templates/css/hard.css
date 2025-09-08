@@ -1,0 +1,144 @@
+/* Reset */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  font-size: 100%;
+  vertical-align: baseline;
+  background: transparent;
+  transition: all 0.3s ease; /* Smooth transition */
+}
+
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font */
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  background-color: #1A1A1A; /* Dark background */
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+header {
+  background-color: #333;
+  padding: 20px;
+  text-align: center;
+  color: #FFF;
+}
+
+header h1 {
+  font-size: 36px;
+  font-weight: bold;
+  letter-spacing: 2px; /* Increased letter spacing */
+}
+
+/* Navigation Styles */
+nav {
+  margin-top: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #FFF;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #FF5500; /* Catchy hover background */
+}
+
+/* Main Content Styles */
+main {
+  margin-top: 20px;
+  background-color: #FFF;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Hard box shadow */
+}
+
+main h2 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+main p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+main a {
+  color: #FF5500;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+main a:hover {
+  color: #FF7F00; /* Brighter link color on hover */
+}
+
+/* Footer Styles */
+footer {
+  background-color: #333;
+  padding: 20px;
+  text-align: center;
+  color: #FFF;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  header, footer {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  main h2 {
+    font-size: 20px;
+  }
+
+  main p {
+    font-size: 14px;
+  }
+
+  nav ul li a {
+    padding: 6px 12px;
+  }
+}

@@ -1,0 +1,42 @@
+\hypertarget{Expander_8hpp_source}{}\doxysection{Expander.\+hpp}
+\label{Expander_8hpp_source}\index{includes/EditMenu/Expander.hpp@{includes/EditMenu/Expander.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ EXPANDER\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ EXPANDER\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classExpander}{Expander}}\ :\ \textcolor{keyword}{public}\ QPushButton}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classExpander}{Expander}}(QString\ \textcolor{keyword}{const}\&,\ uint,\ QTreeWidget*);}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classExpander}{Expander}}(QString\ \textcolor{keyword}{const}\&,\ uint,\ QTreeWidgetItem*,\ QTreeWidget*);}
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{classExpander}{Expander}}(\mbox{\hyperlink{classExpander}{Expander}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classExpander}{Expander}}(\mbox{\hyperlink{classExpander}{Expander}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classExpander}{Expander}}\ \&\ operator=(\mbox{\hyperlink{classExpander}{Expander}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classExpander}{Expander}}\ \&\ operator=(\mbox{\hyperlink{classExpander}{Expander}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classExpander}{\string~Expander}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classExpander_a97bae01004f7202f5b34e51e95d13a61}{addWidget}}(QWidget*);}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ onPressed();}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ rotateIcon();}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \ \ \ \ QTreeWidgetItem\ *\_treeWidgetItem;}
+\DoxyCodeLine{00028\ \ \ \ \ QGridLayout\ *\_frameLayout;}
+\DoxyCodeLine{00029\ \ \ \ \ QIcon\ \_normalIcon;}
+\DoxyCodeLine{00030\ \ \ \ \ QIcon\ \_rotatedIcon;}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \ \ \ \ uint\ \_maxCol;}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \};}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

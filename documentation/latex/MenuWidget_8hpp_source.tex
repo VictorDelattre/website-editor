@@ -1,0 +1,39 @@
+\hypertarget{MenuWidget_8hpp_source}{}\doxysection{Menu\+Widget.\+hpp}
+\label{MenuWidget_8hpp_source}\index{includes/Global/MenuWidget/MenuWidget.hpp@{includes/Global/MenuWidget/MenuWidget.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MENUWIDGET\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MENUWIDGET\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}};}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}(QString\ \textcolor{keyword}{const}\&,\ \mbox{\hyperlink{classMainWindow}{MainWindow}}*,\ QWidget*\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}(\mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}(\mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \&\ operator=(\mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \&\ operator=(\mbox{\hyperlink{classMenuWidget}{MenuWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classMenuWidget}{\string~MenuWidget}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}*\ \mbox{\hyperlink{classMenuWidget_ae92626e6282a861b8dc3f507637ae1ca}{mainWindow}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00022\ \ \ \ \ QFormLayout*\ \mbox{\hyperlink{classMenuWidget_ac2f7445046710fb613da4bbb8d21718d}{formLayout}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ signals:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ close();}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ *\_mainWindow;}
+\DoxyCodeLine{00029\ \ \ \ \ QFormLayout\ *\_formLayout;}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \};}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

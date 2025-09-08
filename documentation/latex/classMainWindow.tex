@@ -1,0 +1,217 @@
+\hypertarget{classMainWindow}{}\doxysection{Main\+Window Class Reference}
+\label{classMainWindow}\index{MainWindow@{MainWindow}}
+
+
+The \doxylink{classMainWindow}{Main\+Window} class represents the main window of the application.  
+
+
+
+
+Inheritance diagram for Main\+Window\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=213pt]{classMainWindow__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Main\+Window\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=213pt]{classMainWindow__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classMainWindow_a7093a481f61ac3dfd682245aaf4c03fd}{new\+Project}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_a597a226a06b37cb5f8c436d35c9e82bb}{load\+Project}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_a8dc32f64f9e07acc2b7f686386824ea1}{save\+Project}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_aa00775c975d0f63797232189175e77bb}{export\+Project}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_a08a6736b4c03de0395a458088faf22de}{settings}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_a5d3f8231e04505de3d2855d69b273b60}{setup\+Main\+Menu}} ()
+\item 
+void \mbox{\hyperlink{classMainWindow_aade53f75979b020b0dd12e1b07f24d1a}{setup\+Edit\+Menu}} (QString const \&)
+\end{DoxyCompactItemize}
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classMainWindow_abba5540d2556ecafc53bdf56a258468f}\label{classMainWindow_abba5540d2556ecafc53bdf56a258468f} 
+void {\bfseries application\+Style\+Changed} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classMainWindow_a34f52eb2118567dd57bbeaa97efd878d}{Main\+Window}} (\mbox{\hyperlink{classCustomStyle}{Custom\+Style}} $\ast$, QWidget $\ast$=nullptr)
+\item 
+\Hypertarget{classMainWindow_a7bf4df9a97e1dcfb1db56adaa0c7b61e}\label{classMainWindow_a7bf4df9a97e1dcfb1db56adaa0c7b61e} 
+{\bfseries Main\+Window} (\mbox{\hyperlink{classMainWindow}{Main\+Window}} const \&)=delete
+\item 
+\Hypertarget{classMainWindow_a3059dd0ffc41647d912a954259bbc053}\label{classMainWindow_a3059dd0ffc41647d912a954259bbc053} 
+{\bfseries Main\+Window} (\mbox{\hyperlink{classMainWindow}{Main\+Window}} \&\&)=delete
+\item 
+\Hypertarget{classMainWindow_ae4bfb05f7a5bf8f2f5b08f3003272ce5}\label{classMainWindow_ae4bfb05f7a5bf8f2f5b08f3003272ce5} 
+\mbox{\hyperlink{classMainWindow}{Main\+Window}} \& {\bfseries operator=} (\mbox{\hyperlink{classMainWindow}{Main\+Window}} const \&)=delete
+\item 
+\Hypertarget{classMainWindow_a54da5b008666d19dcdfb1a5102057b99}\label{classMainWindow_a54da5b008666d19dcdfb1a5102057b99} 
+\mbox{\hyperlink{classMainWindow}{Main\+Window}} \& {\bfseries operator=} (\mbox{\hyperlink{classMainWindow}{Main\+Window}} \&\&)=delete
+\item 
+QString \mbox{\hyperlink{classMainWindow_a2f3d434787764c2b01859c6ef514726e}{application\+Path}} () const
+\item 
+void \mbox{\hyperlink{classMainWindow_ad54d137df8ef0e3dd5f865e0eae2b946}{set\+Application\+Path}} (QString const \&)
+\item 
+Theme \mbox{\hyperlink{classMainWindow_a00234ffe633bb7b3ecbd59df40fb6554}{application\+Theme}} () const
+\item 
+void \mbox{\hyperlink{classMainWindow_a01ce413586c60032b29528c02d2ea5a2}{set\+Application\+Theme}} (Theme)
+\item 
+void \mbox{\hyperlink{classMainWindow_acbde08065ea391d8f366047321e5653e}{critical\+Error}} (QString const \&)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classMainWindow}{Main\+Window} class represents the main window of the application. 
+
+The \doxylink{classMainWindow}{Main\+Window} class serves as the main interface for the application. It provides functionalities for creating, loading, and saving projects, as well as configuring application settings. The window can switch between different menus, such as the main menu and the website editing menu, depending on the current context. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classMainWindow_a34f52eb2118567dd57bbeaa97efd878d}\label{classMainWindow_a34f52eb2118567dd57bbeaa97efd878d} 
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\index{MainWindow@{MainWindow}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{MainWindow()}{MainWindow()}}
+{\footnotesize\ttfamily Main\+Window\+::\+Main\+Window (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classCustomStyle}{Custom\+Style}} $\ast$}]{custom\+Style,  }\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs a \doxylink{classMainWindow}{Main\+Window} object with the given {\ttfamily parent}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em parent} & The parent widget. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classMainWindow_a2f3d434787764c2b01859c6ef514726e}\label{classMainWindow_a2f3d434787764c2b01859c6ef514726e} 
+\index{MainWindow@{MainWindow}!applicationPath@{applicationPath}}
+\index{applicationPath@{applicationPath}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{applicationPath()}{applicationPath()}}
+{\footnotesize\ttfamily QString Main\+Window\+::application\+Path (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+Returns the application path.
+
+\begin{DoxyReturn}{Returns}
+The application path. 
+\end{DoxyReturn}
+\Hypertarget{classMainWindow_a00234ffe633bb7b3ecbd59df40fb6554}\label{classMainWindow_a00234ffe633bb7b3ecbd59df40fb6554} 
+\index{MainWindow@{MainWindow}!applicationTheme@{applicationTheme}}
+\index{applicationTheme@{applicationTheme}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{applicationTheme()}{applicationTheme()}}
+{\footnotesize\ttfamily Theme Main\+Window\+::application\+Theme (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+Returns the application theme.
+
+\begin{DoxyReturn}{Returns}
+The application theme. 
+\end{DoxyReturn}
+\Hypertarget{classMainWindow_acbde08065ea391d8f366047321e5653e}\label{classMainWindow_acbde08065ea391d8f366047321e5653e} 
+\index{MainWindow@{MainWindow}!criticalError@{criticalError}}
+\index{criticalError@{criticalError}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{criticalError()}{criticalError()}}
+{\footnotesize\ttfamily void Main\+Window\+::critical\+Error (\begin{DoxyParamCaption}\item[{QString const \&}]{message }\end{DoxyParamCaption})}
+
+Displays a critical error message box with the given {\ttfamily message}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em message} & The error message to be displayed. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMainWindow_aa00775c975d0f63797232189175e77bb}\label{classMainWindow_aa00775c975d0f63797232189175e77bb} 
+\index{MainWindow@{MainWindow}!exportProject@{exportProject}}
+\index{exportProject@{exportProject}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{exportProject}{exportProject}}
+{\footnotesize\ttfamily void Main\+Window\+::export\+Project (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Opens a file dialog to select a directory for exporting the project. If a directory is selected, performs the desired operations with the selected directory. \Hypertarget{classMainWindow_a597a226a06b37cb5f8c436d35c9e82bb}\label{classMainWindow_a597a226a06b37cb5f8c436d35c9e82bb} 
+\index{MainWindow@{MainWindow}!loadProject@{loadProject}}
+\index{loadProject@{loadProject}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{loadProject}{loadProject}}
+{\footnotesize\ttfamily void Main\+Window\+::load\+Project (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Opens a dialog to load an existing project. \Hypertarget{classMainWindow_a7093a481f61ac3dfd682245aaf4c03fd}\label{classMainWindow_a7093a481f61ac3dfd682245aaf4c03fd} 
+\index{MainWindow@{MainWindow}!newProject@{newProject}}
+\index{newProject@{newProject}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{newProject}{newProject}}
+{\footnotesize\ttfamily void Main\+Window\+::new\+Project (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Opens a dialog to create a new project. \Hypertarget{classMainWindow_a8dc32f64f9e07acc2b7f686386824ea1}\label{classMainWindow_a8dc32f64f9e07acc2b7f686386824ea1} 
+\index{MainWindow@{MainWindow}!saveProject@{saveProject}}
+\index{saveProject@{saveProject}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{saveProject}{saveProject}}
+{\footnotesize\ttfamily void Main\+Window\+::save\+Project (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Saves the current project. \Hypertarget{classMainWindow_ad54d137df8ef0e3dd5f865e0eae2b946}\label{classMainWindow_ad54d137df8ef0e3dd5f865e0eae2b946} 
+\index{MainWindow@{MainWindow}!setApplicationPath@{setApplicationPath}}
+\index{setApplicationPath@{setApplicationPath}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{setApplicationPath()}{setApplicationPath()}}
+{\footnotesize\ttfamily void Main\+Window\+::set\+Application\+Path (\begin{DoxyParamCaption}\item[{QString const \&}]{new\+Application\+Path }\end{DoxyParamCaption})}
+
+Sets the application path to {\ttfamily new\+Application\+Path}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+Application\+Path} & The new application path to be set. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMainWindow_a01ce413586c60032b29528c02d2ea5a2}\label{classMainWindow_a01ce413586c60032b29528c02d2ea5a2} 
+\index{MainWindow@{MainWindow}!setApplicationTheme@{setApplicationTheme}}
+\index{setApplicationTheme@{setApplicationTheme}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{setApplicationTheme()}{setApplicationTheme()}}
+{\footnotesize\ttfamily void Main\+Window\+::set\+Application\+Theme (\begin{DoxyParamCaption}\item[{Theme}]{new\+Application\+Theme }\end{DoxyParamCaption})}
+
+Sets the application theme to {\ttfamily new\+Application\+Theme}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em new\+Application\+Theme} & The new application theme to be set. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMainWindow_a08a6736b4c03de0395a458088faf22de}\label{classMainWindow_a08a6736b4c03de0395a458088faf22de} 
+\index{MainWindow@{MainWindow}!settings@{settings}}
+\index{settings@{settings}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{settings}{settings}}
+{\footnotesize\ttfamily void Main\+Window\+::settings (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Opens a dialog to configure application settings. \Hypertarget{classMainWindow_aade53f75979b020b0dd12e1b07f24d1a}\label{classMainWindow_aade53f75979b020b0dd12e1b07f24d1a} 
+\index{MainWindow@{MainWindow}!setupEditMenu@{setupEditMenu}}
+\index{setupEditMenu@{setupEditMenu}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{setupEditMenu}{setupEditMenu}}
+{\footnotesize\ttfamily void Main\+Window\+::setup\+Edit\+Menu (\begin{DoxyParamCaption}\item[{QString const \&}]{project\+Path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Sets up the UI elements and dock widgets for the website editing menu.
+
+
+\begin{DoxyParams}{Parameters}
+{\em project\+Path} & The path of the project to be loaded. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classMainWindow_a5d3f8231e04505de3d2855d69b273b60}\label{classMainWindow_a5d3f8231e04505de3d2855d69b273b60} 
+\index{MainWindow@{MainWindow}!setupMainMenu@{setupMainMenu}}
+\index{setupMainMenu@{setupMainMenu}!MainWindow@{MainWindow}}
+\doxysubsubsection{\texorpdfstring{setupMainMenu}{setupMainMenu}}
+{\footnotesize\ttfamily void Main\+Window\+::setup\+Main\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Sets up the main menu and toolbar for the application\textquotesingle{}s main view. 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/Main\+Window.\+hpp\item 
+sources/Main\+Window.\+cpp\end{DoxyCompactItemize}

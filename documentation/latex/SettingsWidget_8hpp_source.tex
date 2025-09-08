@@ -1,0 +1,38 @@
+\hypertarget{SettingsWidget_8hpp_source}{}\doxysection{Settings\+Widget.\+hpp}
+\label{SettingsWidget_8hpp_source}\index{includes/Global/MenuWidget/SettingsWidget.hpp@{includes/Global/MenuWidget/SettingsWidget.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SETTINGSWIDGET\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SETTINGSWIDGET\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}Global/MenuWidget/MenuWidget.hpp"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classMenuWidget}{MenuWidget}}}
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}(\mbox{\hyperlink{classMainWindow}{MainWindow}}*,\ QWidget*\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}(\mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}(\mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \&\ operator=(\mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \&\ operator=(\mbox{\hyperlink{classSettingsWidget}{SettingsWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classSettingsWidget}{\string~SettingsWidget}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ updateDirectory(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ chooseDirectory();}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ signals:}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{void}\ pathChanged(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

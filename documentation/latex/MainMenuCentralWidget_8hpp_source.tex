@@ -1,0 +1,38 @@
+\hypertarget{MainMenuCentralWidget_8hpp_source}{}\doxysection{Main\+Menu\+Central\+Widget.\+hpp}
+\label{MainMenuCentralWidget_8hpp_source}\index{includes/MainMenu/MainMenuCentralWidget.hpp@{includes/MainMenu/MainMenuCentralWidget.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MAINMENUCENTRALWIDGET\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MAINMENUCENTRALWIDGET\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}};}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}(\mbox{\hyperlink{classMainWindow}{MainWindow}}*);}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}(\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}(\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \&\ operator=(\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \&\ operator=(\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{\string~MainMenuCentralWidget}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainMenuCentralWidget_ac40c905d5293fdea125e9fa2cca50152}{info}}();}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainMenuCentralWidget_a86ac9db1b94524d5ed0b9fc85d958a08}{newProject}}();}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainMenuCentralWidget_ad8cc3beb86b1d7f14717bc296b170040}{loadProject}}();}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classMainMenuCentralWidget_abb93805477f1bb5cf87489383707d730}{settings}}();}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00028\ \ \ \ \ QStackedLayout\ *\_stackedLayout;}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \};}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

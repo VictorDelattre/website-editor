@@ -1,0 +1,162 @@
+\hypertarget{classElementPreview}{}\doxysection{Element\+Preview Class Reference}
+\label{classElementPreview}\index{ElementPreview@{ElementPreview}}
+
+
+The \doxylink{classElementPreview}{Element\+Preview} class represents a preview widget for an element.  
+
+
+
+
+Inheritance diagram for Element\+Preview\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=197pt]{classElementPreview__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Element\+Preview\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=197pt]{classElementPreview__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classElementPreview_a9b661a2e6a2d2a6cf9008707f503ab58}\label{classElementPreview_a9b661a2e6a2d2a6cf9008707f503ab58} 
+void {\bfseries update\+Style} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Signals}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{classElementPreview_a894e5dd2ff900dff187ac2dbabffe050}\label{classElementPreview_a894e5dd2ff900dff187ac2dbabffe050} 
+void {\bfseries hovered\+In} (QString const \&)
+\item 
+\Hypertarget{classElementPreview_a151d3973117169a20a7732b05d4a07db}\label{classElementPreview_a151d3973117169a20a7732b05d4a07db} 
+void {\bfseries hovered\+Out} ()
+\item 
+\Hypertarget{classElementPreview_a3254a4608303e535e264954ea4e6f049}\label{classElementPreview_a3254a4608303e535e264954ea4e6f049} 
+void {\bfseries pressed} (QString const \&, QString const \&, QString const \&=\char`\"{}\char`\"{})
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classElementPreview_a2aec1bec02c3dcdf4eb9f39e795dd8bd}{Element\+Preview}} (QString const \&, QString const \&, QString const \&, QWidget $\ast$=nullptr)
+\item 
+\mbox{\hyperlink{classElementPreview_ac4600f0e68e5572223a4a78055297676}{Element\+Preview}} (QString const \&, QString const \&, QString const \&, QPixmap const \&, QWidget $\ast$=nullptr)
+\item 
+\Hypertarget{classElementPreview_a8940b17f76244492e3f8de384ef6faa8}\label{classElementPreview_a8940b17f76244492e3f8de384ef6faa8} 
+{\bfseries Element\+Preview} (\mbox{\hyperlink{classElementPreview}{Element\+Preview}} const \&)=delete
+\item 
+\Hypertarget{classElementPreview_a707ce772d0dd5771904421c10634dde1}\label{classElementPreview_a707ce772d0dd5771904421c10634dde1} 
+{\bfseries Element\+Preview} (\mbox{\hyperlink{classElementPreview}{Element\+Preview}} \&\&)=delete
+\item 
+\Hypertarget{classElementPreview_a09a4ccc603a083eeb48ad08633d6200a}\label{classElementPreview_a09a4ccc603a083eeb48ad08633d6200a} 
+\mbox{\hyperlink{classElementPreview}{Element\+Preview}} \& {\bfseries operator=} (\mbox{\hyperlink{classElementPreview}{Element\+Preview}} const \&)=delete
+\item 
+\Hypertarget{classElementPreview_a28b4caed32243344d3a56833607b033d}\label{classElementPreview_a28b4caed32243344d3a56833607b033d} 
+\mbox{\hyperlink{classElementPreview}{Element\+Preview}} \& {\bfseries operator=} (\mbox{\hyperlink{classElementPreview}{Element\+Preview}} \&\&)=delete
+\item 
+void \mbox{\hyperlink{classElementPreview_a5cc4a203180c16d1da1cb72f4e481489}{enter\+Event}} (QEvent $\ast$) override
+\item 
+void \mbox{\hyperlink{classElementPreview_abcdc601fddbee8d357d94848a036b819}{leave\+Event}} (QEvent $\ast$) override
+\item 
+void \mbox{\hyperlink{classElementPreview_a24270dde06cbbfe291158cfe43cb42e2}{mouse\+Press\+Event}} (QMouse\+Event $\ast$) override
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classElementPreview}{Element\+Preview} class represents a preview widget for an element. 
+
+The \doxylink{classElementPreview}{Element\+Preview} class provides a visual representation of an element with a title and an optional icon. It is used to display previews of elements in various contexts, such as in a list or grid view. The widget supports mouse events for interaction, such as hovering and clicking. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classElementPreview_a2aec1bec02c3dcdf4eb9f39e795dd8bd}\label{classElementPreview_a2aec1bec02c3dcdf4eb9f39e795dd8bd} 
+\index{ElementPreview@{ElementPreview}!ElementPreview@{ElementPreview}}
+\index{ElementPreview@{ElementPreview}!ElementPreview@{ElementPreview}}
+\doxysubsubsection{\texorpdfstring{ElementPreview()}{ElementPreview()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Element\+Preview\+::\+Element\+Preview (\begin{DoxyParamCaption}\item[{QString const \&}]{title\+ID,  }\item[{QString const \&}]{title,  }\item[{QString const \&}]{description,  }\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs an \doxylink{classElementPreview}{Element\+Preview} object with the given {\ttfamily title}, {\ttfamily description}, and {\ttfamily parent}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em title} & The title of the element. \\
+\hline
+{\em description} & The description of the element. \\
+\hline
+{\em parent} & The parent widget. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classElementPreview_ac4600f0e68e5572223a4a78055297676}\label{classElementPreview_ac4600f0e68e5572223a4a78055297676} 
+\index{ElementPreview@{ElementPreview}!ElementPreview@{ElementPreview}}
+\index{ElementPreview@{ElementPreview}!ElementPreview@{ElementPreview}}
+\doxysubsubsection{\texorpdfstring{ElementPreview()}{ElementPreview()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Element\+Preview\+::\+Element\+Preview (\begin{DoxyParamCaption}\item[{QString const \&}]{title\+ID,  }\item[{QString const \&}]{title,  }\item[{QString const \&}]{description,  }\item[{QPixmap const \&}]{pixmap,  }\item[{QWidget $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs an \doxylink{classElementPreview}{Element\+Preview} object with the given {\ttfamily pixmap}, {\ttfamily title}, {\ttfamily description}, and {\ttfamily parent}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em pixmap} & The icon pixmap of the element. \\
+\hline
+{\em title} & The title of the element. \\
+\hline
+{\em description} & The description of the element. \\
+\hline
+{\em parent} & The parent widget. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classElementPreview_a5cc4a203180c16d1da1cb72f4e481489}\label{classElementPreview_a5cc4a203180c16d1da1cb72f4e481489} 
+\index{ElementPreview@{ElementPreview}!enterEvent@{enterEvent}}
+\index{enterEvent@{enterEvent}!ElementPreview@{ElementPreview}}
+\doxysubsubsection{\texorpdfstring{enterEvent()}{enterEvent()}}
+{\footnotesize\ttfamily void Element\+Preview\+::enter\+Event (\begin{DoxyParamCaption}\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+Handles the event when the mouse enters the widget.
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The event object. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classElementPreview_abcdc601fddbee8d357d94848a036b819}\label{classElementPreview_abcdc601fddbee8d357d94848a036b819} 
+\index{ElementPreview@{ElementPreview}!leaveEvent@{leaveEvent}}
+\index{leaveEvent@{leaveEvent}!ElementPreview@{ElementPreview}}
+\doxysubsubsection{\texorpdfstring{leaveEvent()}{leaveEvent()}}
+{\footnotesize\ttfamily void Element\+Preview\+::leave\+Event (\begin{DoxyParamCaption}\item[{QEvent $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+Handles the event when the mouse leaves the widget.
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The event object. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classElementPreview_a24270dde06cbbfe291158cfe43cb42e2}\label{classElementPreview_a24270dde06cbbfe291158cfe43cb42e2} 
+\index{ElementPreview@{ElementPreview}!mousePressEvent@{mousePressEvent}}
+\index{mousePressEvent@{mousePressEvent}!ElementPreview@{ElementPreview}}
+\doxysubsubsection{\texorpdfstring{mousePressEvent()}{mousePressEvent()}}
+{\footnotesize\ttfamily void Element\+Preview\+::mouse\+Press\+Event (\begin{DoxyParamCaption}\item[{QMouse\+Event $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+Handles the event when a mouse button is pressed on the widget.
+
+
+\begin{DoxyParams}{Parameters}
+{\em event} & The event object. \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/\+Global/Element\+Preview.\+hpp\item 
+sources/\+Global/Element\+Preview.\+cpp\end{DoxyCompactItemize}

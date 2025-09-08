@@ -1,0 +1,67 @@
+\hypertarget{CustomStyle_8hpp_source}{}\doxysection{Custom\+Style.\+hpp}
+\label{CustomStyle_8hpp_source}\index{includes/Global/CustomStyle.hpp@{includes/Global/CustomStyle.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ CUSTOMSTYLE\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ CUSTOMSTYLE\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}MainWindow.hpp"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}ElementPreview.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <QProxyStyle>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <QPainterPath>}}
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ :\ \textcolor{keyword}{public}\ QProxyStyle}
+\DoxyCodeLine{00013\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}(QStyle\ *style=\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}(\mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}(\mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \&\ operator=(\mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \&\ operator=(\mbox{\hyperlink{classCustomStyle}{CustomStyle}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classCustomStyle}{\string~CustomStyle}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{comment}{//\ Implement\ the\ necessary\ functions\ from\ QStyle\ ...}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ drawControl(ControlElement,\ \textcolor{keyword}{const}\ QStyleOption*,\ QPainter*,\ \textcolor{keyword}{const}\ QWidget\ *\ =\ \textcolor{keyword}{nullptr})\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ QString\ getstylesheet();}
+\DoxyCodeLine{00028\ \ \ \ \ QList<QString>\ getColors();}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ setTheme(Theme);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ drawCustomButton(\textcolor{keyword}{const}\ QStyleOption*\ option,\ QPainter*\ painter)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ drawCustomDockWidget(\textcolor{keyword}{const}\ QStyleOption*\ option,\ QPainter*\ painter)\textcolor{keyword}{const};}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ drawCustomMenu(\textcolor{keyword}{const}\ QStyleOption*\ option,\ QPainter*\ painter)\textcolor{keyword}{const};}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ drawCustomFrame(\textcolor{keyword}{const}\ QStyleOption*\ option,\ QPainter*\ painter)\textcolor{keyword}{const};}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ drawRoundedRectWithColor(QPainter*\ painter,\ \textcolor{keyword}{const}\ QRectF\&\ rect,\ qreal\ radius,\ \textcolor{keyword}{const}\ QColor\&\ color)\textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{void}\ drawText(QPainter*\ painter,\ \textcolor{keyword}{const}\ QRectF\&\ rect,\ \textcolor{keyword}{const}\ QColor\&\ textColor,\ \textcolor{keyword}{const}\ QString\&\ text,\ \textcolor{keyword}{const}\ QString\ \&Align=\textcolor{stringliteral}{"{}left"{}})\textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{void}\ drawIcon(\textcolor{keyword}{const}\ QIcon\&\ icon,\ QPainter*\ painter,\ \textcolor{keyword}{const}\ QRectF\&\ iconRect)\textcolor{keyword}{const};}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ QString\ \_hoverColor;}
+\DoxyCodeLine{00046\ \ \ \ \ QString\ \_clickColor;}
+\DoxyCodeLine{00047\ \ \ \ \ QString\ \_backgroundColor;}
+\DoxyCodeLine{00048\ \ \ \ \ QString\ \_textColor;}
+\DoxyCodeLine{00049\ \ \ \ \ QString\ \_elementColor;}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \ \ \ \ qreal\ \_radius;}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \ \ Theme\ \_theme;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \};}
+\DoxyCodeLine{00060\ }
+\DoxyCodeLine{00061\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

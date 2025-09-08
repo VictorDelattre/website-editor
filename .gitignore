@@ -1,0 +1,8 @@
+# CMake
+build/*
+build*/*
+
+# Qt Creator
+*.user
+
+# Qm files?

@@ -1,0 +1,35 @@
+\hypertarget{ElementIDGenerator_8hpp_source}{}\doxysection{Element\+IDGenerator.\+hpp}
+\label{ElementIDGenerator_8hpp_source}\index{includes/Global/ElementIDGenerator.hpp@{includes/Global/ElementIDGenerator.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ ELEMENTIDGENERATOR\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ ELEMENTIDGENERATOR\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keyword}{static}\ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\&\ instance();}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \ \ \ \ QString\ generateUniqueID();}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keywordtype}{void}\ deleteID(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}();}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}(\mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}(\mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \&\ operator=(\mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \&\ operator=(\mbox{\hyperlink{classElementIDGenerator}{ElementIDGenerator}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classElementIDGenerator}{\string~ElementIDGenerator}}();}
+\DoxyCodeLine{00022\ }
+\DoxyCodeLine{00023\ \ \ \ \ QSettings\ \_settings;}
+\DoxyCodeLine{00024\ \ \ \ \ uint\ \_counter;}
+\DoxyCodeLine{00025\ \ \ \ \ QSet<uint>\ \_deletedIDs;}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \};}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

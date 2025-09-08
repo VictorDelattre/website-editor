@@ -1,0 +1,7 @@
+<map id="MenuWidget" name="MenuWidget">
+<area shape="rect" id="node1" title="The MenuWidget class represents a custom menu widget." alt="" coords="220,119,352,344"/>
+<area shape="rect" id="node3" href="$classLoadProjectWidget.html" title="The LoadProjectWidget class represents a widget for loading projects." alt="" coords="5,402,177,567"/>
+<area shape="rect" id="node4" href="$classNewProjectWidget.html" title="The NewProjectWidget class represents a widget for creating a new project." alt="" coords="201,392,371,577"/>
+<area shape="rect" id="node5" href="$classSettingsWidget.html" title="The SettingsWidget class represents a widget for configuring application settings." alt="" coords="395,402,545,567"/>
+<area shape="rect" id="node2" title=" " alt="" coords="251,5,321,71"/>
+</map>

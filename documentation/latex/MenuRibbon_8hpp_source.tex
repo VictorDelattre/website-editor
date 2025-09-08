@@ -1,0 +1,34 @@
+\hypertarget{MenuRibbon_8hpp_source}{}\doxysection{Menu\+Ribbon.\+hpp}
+\label{MenuRibbon_8hpp_source}\index{includes/MainMenu/MenuRibbon.hpp@{includes/MainMenu/MenuRibbon.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MENURIBBON\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MENURIBBON\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}};}
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}};}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ :\ \textcolor{keyword}{public}\ QFrame}
+\DoxyCodeLine{00011\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}(\mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}*,\ \mbox{\hyperlink{classMainWindow}{MainWindow}}*,\ QWidget*\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}(\mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}(\mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \&\ operator=(\mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \&\ operator=(\mbox{\hyperlink{classMenuRibbon}{MenuRibbon}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classMenuRibbon}{\string~MenuRibbon}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00023\ \ \ \ \ \mbox{\hyperlink{classMainMenuCentralWidget}{MainMenuCentralWidget}}\ *\_mainMenuCentralWidget;}
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ *\_mainWindow;}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

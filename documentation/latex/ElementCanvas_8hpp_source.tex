@@ -1,0 +1,57 @@
+\hypertarget{ElementCanvas_8hpp_source}{}\doxysection{Element\+Canvas.\+hpp}
+\label{ElementCanvas_8hpp_source}\index{includes/EditMenu/ElementCanvas.hpp@{includes/EditMenu/ElementCanvas.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ ELEMENTCANVAS\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ ELEMENTCANVAS\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }BorderWidgetWithElementBlock;}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ :\ \textcolor{keyword}{public}\ QFrame}
+\DoxyCodeLine{00010\ \{}
+\DoxyCodeLine{00011\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}(QString\ \textcolor{keyword}{const}\&,\ QWidget\ *parent\ =\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}(\mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}(\mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \&\ operator=(\mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \&\ operator=(\mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{\string~ElementCanvas}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \ \ \ \ QStringList\ canvasHtmlCode()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00022\ \ \ \ \ ElementType\ textToElementType(QString\ \textcolor{keyword}{const}\&)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ addElementBlock(QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&\ =\ \textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ elementSelected(BorderWidgetWithElementBlock*);}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ changeElementIndex(BorderWidgetWithElementBlock*,\ \textcolor{keywordtype}{bool});}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ removeElement(BorderWidgetWithElementBlock*);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ changeSelectedElementStyle(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ signals:}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ changeDescription(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ changeStyle(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00038\ \ \ \ \ uint\ selectedBorderWidgetWithElementBlockIndex;}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ initMap();}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \ \ \ \ QVBoxLayout\ *\_layout;}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ QString\ \_projectName;}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ QMap<QString,\ ElementType>\ \_textToElementTypeMap;}
+\DoxyCodeLine{00046\ \ \ \ \ QVector<BorderWidgetWithElementBlock*>\ \_borderWidgetWithElementBlockVector;}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \};}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{00051\ }
+
+\end{DoxyCode}

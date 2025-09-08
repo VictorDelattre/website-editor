@@ -1,0 +1,36 @@
+\hypertarget{EditMenuBar_8hpp_source}{}\doxysection{Edit\+Menu\+Bar.\+hpp}
+\label{EditMenuBar_8hpp_source}\index{includes/EditMenu/EditMenuBar.hpp@{includes/EditMenu/EditMenuBar.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ EDITMENUBAR\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ EDITMENUBAR\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}Global/CustomMenuBar.hpp"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}};}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classCustomMenuBar}{CustomMenuBar}}}
+\DoxyCodeLine{00013\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}*,\ \mbox{\hyperlink{classMainWindow}{MainWindow}}*);}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}(\mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}(\mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \&\ operator=(\mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \&\ operator=(\mbox{\hyperlink{classEditMenuBar}{EditMenuBar}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classEditMenuBar}{\string~EditMenuBar}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ *\_websiteEditor;}
+\DoxyCodeLine{00026\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ *\_mainWindow;}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \};}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

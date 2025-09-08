@@ -1,0 +1,58 @@
+\hypertarget{WebsiteEditor_8hpp_source}{}\doxysection{Website\+Editor.\+hpp}
+\label{WebsiteEditor_8hpp_source}\index{includes/EditMenu/WebsiteEditor.hpp@{includes/EditMenu/WebsiteEditor.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ WEBSITEEDITOR\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ WEBSITEEDITOR\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classMainWindow}{MainWindow}};}
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCustomToolTip}{CustomToolTip}};}
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElementCanvas}{ElementCanvas}};}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classWebPage}{WebPage}};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00013\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}(QString\ \textcolor{keyword}{const}\&,\ \mbox{\hyperlink{classMainWindow}{MainWindow}}*);}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \&\ operator=(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \&\ operator=(\mbox{\hyperlink{classWebsiteEditor}{WebsiteEditor}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00022\ \ \ \ \ \mbox{\hyperlink{classWebsiteEditor}{\string~WebsiteEditor}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}*\ elementCanvas()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00025\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}*\ mainWindow()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{void}\ seeWebPage();}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ newWebPage();}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ loadWebPage();}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ clearElementCanvas(QLayout\ *layout);}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{public}\ slots:}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classWebsiteEditor_aa305ff12c017fc9a9a51a498ea05df75}{toggleView}}();}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classWebsiteEditor_af444b7220c4e71f3b69dd5dedbef7877}{displayToolTip}}(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classWebsiteEditor_aec2ab02b9b75330f858357fe40873908}{hideToolTip}}();}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ saveWebPage(QString\ \textcolor{keyword}{const}\&\ =\ \textcolor{stringliteral}{"{}"{}});}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00041\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00042\ \ \ \ \ QStackedLayout\ *\_stackedLayout;}
+\DoxyCodeLine{00043\ \ \ \ \ \mbox{\hyperlink{classCustomToolTip}{CustomToolTip}}\ *\_customToolTip;}
+\DoxyCodeLine{00044\ \ \ \ \ \mbox{\hyperlink{classElementCanvas}{ElementCanvas}}\ *\_elementCanvas;}
+\DoxyCodeLine{00045\ \ \ \ \ \mbox{\hyperlink{classWebPage}{WebPage}}\ *\_webPage;}
+\DoxyCodeLine{00046\ \ \ \ \ \mbox{\hyperlink{classMainWindow}{MainWindow}}\ *\_mainWindow;}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \ \ \ \ QString\ \_projectPath;}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \};}
+\DoxyCodeLine{00051\ }
+\DoxyCodeLine{00052\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

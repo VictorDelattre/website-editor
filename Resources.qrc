@@ -1,0 +1,71 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+<qresource>
+    <file>translations/fr_FR.ts</file>
+    <file>translations/fr_FR.qm</file>
+    
+    <file>resources/presentation.xhtml</file>
+    <file>resources/test.xhtml</file>
+    
+    <file>resources/icons/app.png</file>
+    
+    <file>resources/icons/Button/bin.png</file>
+    <file>resources/icons/Button/right-arrow.png</file>
+    <file>resources/icons/Button/down-arrow.png</file>
+    <file>resources/icons/Button/up_arrow.png</file>
+    <file>resources/icons/Button/down_arrow.png</file>
+    <file>resources/icons/Button/left_arrow.png</file>
+    <file>resources/icons/Button/right_arrow.png</file>
+    <file>resources/icons/Button/folder.png</file>
+    
+    <file>resources/icons/Form/Button.png</file>
+    <file>resources/icons/Form/CheckBox.png</file>
+    <file>resources/icons/Form/Radio.png</file>
+    <file>resources/icons/Form/Reset.png</file>
+    <file>resources/icons/Form/Submit.png</file>
+    <file>resources/icons/Form/Number.png</file>
+    <file>resources/icons/Form/Email.png</file>
+    <file>resources/icons/Form/File.png</file>
+    <file>resources/icons/Form/Tel.png</file>
+    <file>resources/icons/Form/Text.png</file>
+    <file>resources/icons/Form/Password.png</file>
+    <file>resources/icons/Form/Search.png</file>
+    <file>resources/icons/Form/Date.png</file>
+
+    <file>resources/icons/Media/Audio.png</file>
+    <file>resources/icons/Media/Image.png</file>
+    <file>resources/icons/Media/Video.png</file>
+    
+    <file>resources/icons/Element/Calendar.png</file>
+    <file>resources/icons/Element/Table.png</file>
+    <file>resources/icons/Element/Group.png</file>
+    
+    <file>resources/icons/List/Ordered.png</file>
+    <file>resources/icons/List/Unordered.png</file>
+
+    <file>resources/icons/Text/Paragraph.png</file>
+    <file>resources/icons/Text/Bold.png</file>
+    <file>resources/icons/Text/Italic.png</file>
+    <file>resources/icons/Text/Hyperlink.png</file>
+    <file>resources/icons/Text/Underline.png</file>
+
+    <file>resources/icons/Text/Title.png</file>
+    <file>resources/icons/Text/H1.png</file>
+    <file>resources/icons/Text/H2.png</file>
+    <file>resources/icons/Text/H3.png</file>
+    <file>resources/icons/Text/H4.png</file>
+    <file>resources/icons/Text/H5.png</file>
+    
+    
+    
+    
+    <file>resources/templates/test.xhtml</file>
+    
+    <file>resources/templates/css/basic.css</file>
+    <file>resources/templates/css/hard.css</file>
+    <file>resources/templates/css/classic-neutral.css</file>
+    <file>resources/templates/css/classic-cold.css</file>
+    <file>resources/templates/css/classic-warm.css</file>
+
+</qresource>
+</RCC>

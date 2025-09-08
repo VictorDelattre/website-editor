@@ -1,0 +1,131 @@
+\hypertarget{classWebsiteEditor}{}\doxysection{Website\+Editor Class Reference}
+\label{classWebsiteEditor}\index{WebsiteEditor@{WebsiteEditor}}
+
+
+The \doxylink{classWebsiteEditor}{Website\+Editor} class represents the website editing menu in the application.  
+
+
+
+
+Inheritance diagram for Website\+Editor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=210pt]{classWebsiteEditor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Website\+Editor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=210pt]{classWebsiteEditor__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Slots}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classWebsiteEditor_aa305ff12c017fc9a9a51a498ea05df75}{toggle\+View}} ()
+\item 
+void \mbox{\hyperlink{classWebsiteEditor_af444b7220c4e71f3b69dd5dedbef7877}{display\+Tool\+Tip}} (QString const \&)
+\item 
+void \mbox{\hyperlink{classWebsiteEditor_aec2ab02b9b75330f858357fe40873908}{hide\+Tool\+Tip}} ()
+\item 
+\Hypertarget{classWebsiteEditor_a51989d9cba6ed4b545379058b4828f74}\label{classWebsiteEditor_a51989d9cba6ed4b545379058b4828f74} 
+void {\bfseries save\+Web\+Page} (QString const \&=\char`\"{}\char`\"{})
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classWebsiteEditor_a42b59ffffb12d00e0027a0bfcbd57521}{Website\+Editor}} (QString const \&, \mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$)
+\item 
+\Hypertarget{classWebsiteEditor_a8bd47d49e8858dc3b13e0101a1b8792b}\label{classWebsiteEditor_a8bd47d49e8858dc3b13e0101a1b8792b} 
+{\bfseries Website\+Editor} (\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} const \&)=delete
+\item 
+\Hypertarget{classWebsiteEditor_a9f56f594ce3c84dbe0bee64e91114317}\label{classWebsiteEditor_a9f56f594ce3c84dbe0bee64e91114317} 
+{\bfseries Website\+Editor} (\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} \&\&)=delete
+\item 
+\Hypertarget{classWebsiteEditor_a05fa759e2daea6c472424fbdf7dc1bd8}\label{classWebsiteEditor_a05fa759e2daea6c472424fbdf7dc1bd8} 
+\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} \& {\bfseries operator=} (\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} const \&)=delete
+\item 
+\Hypertarget{classWebsiteEditor_af55c48327260e8e1b9420d74672e6351}\label{classWebsiteEditor_af55c48327260e8e1b9420d74672e6351} 
+\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} \& {\bfseries operator=} (\mbox{\hyperlink{classWebsiteEditor}{Website\+Editor}} \&\&)=delete
+\item 
+\Hypertarget{classWebsiteEditor_a8cf52831d391bdee0f1005f71c03614a}\label{classWebsiteEditor_a8cf52831d391bdee0f1005f71c03614a} 
+\mbox{\hyperlink{classElementCanvas}{Element\+Canvas}} $\ast$ {\bfseries element\+Canvas} () const
+\item 
+\Hypertarget{classWebsiteEditor_a6c7c45edaba8de411042fa12a7ec3a57}\label{classWebsiteEditor_a6c7c45edaba8de411042fa12a7ec3a57} 
+\mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$ {\bfseries main\+Window} () const
+\item 
+\Hypertarget{classWebsiteEditor_a9aca7b89f6452d14ab05dc5c3894b5cc}\label{classWebsiteEditor_a9aca7b89f6452d14ab05dc5c3894b5cc} 
+void {\bfseries see\+Web\+Page} ()
+\item 
+\Hypertarget{classWebsiteEditor_a85dc0cf218fd7743afe4824fa2ba92c5}\label{classWebsiteEditor_a85dc0cf218fd7743afe4824fa2ba92c5} 
+void {\bfseries new\+Web\+Page} ()
+\item 
+\Hypertarget{classWebsiteEditor_abb3a641cc2c2c30d4ce4c2aa686f0c28}\label{classWebsiteEditor_abb3a641cc2c2c30d4ce4c2aa686f0c28} 
+void {\bfseries load\+Web\+Page} ()
+\item 
+\Hypertarget{classWebsiteEditor_a10c776509c3322131beadc22d399bc7a}\label{classWebsiteEditor_a10c776509c3322131beadc22d399bc7a} 
+void {\bfseries clear\+Element\+Canvas} (QLayout $\ast$layout)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classWebsiteEditor}{Website\+Editor} class represents the website editing menu in the application. 
+
+The \doxylink{classWebsiteEditor}{Website\+Editor} class provides functionalities for editing a website project. It allows the user to switch between a web view and an editing view, display tooltips, and manage the project path. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classWebsiteEditor_a42b59ffffb12d00e0027a0bfcbd57521}\label{classWebsiteEditor_a42b59ffffb12d00e0027a0bfcbd57521} 
+\index{WebsiteEditor@{WebsiteEditor}!WebsiteEditor@{WebsiteEditor}}
+\index{WebsiteEditor@{WebsiteEditor}!WebsiteEditor@{WebsiteEditor}}
+\doxysubsubsection{\texorpdfstring{WebsiteEditor()}{WebsiteEditor()}}
+{\footnotesize\ttfamily Website\+Editor\+::\+Website\+Editor (\begin{DoxyParamCaption}\item[{QString const \&}]{project\+Path,  }\item[{\mbox{\hyperlink{classMainWindow}{Main\+Window}} $\ast$}]{main\+Window }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs a \doxylink{classWebsiteEditor}{Website\+Editor} object with the given {\ttfamily project\+Path} and {\ttfamily parent}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em project\+Path} & The path of the project to be loaded. \\
+\hline
+{\em parent} & The parent widget. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classWebsiteEditor_af444b7220c4e71f3b69dd5dedbef7877}\label{classWebsiteEditor_af444b7220c4e71f3b69dd5dedbef7877} 
+\index{WebsiteEditor@{WebsiteEditor}!displayToolTip@{displayToolTip}}
+\index{displayToolTip@{displayToolTip}!WebsiteEditor@{WebsiteEditor}}
+\doxysubsubsection{\texorpdfstring{displayToolTip}{displayToolTip}}
+{\footnotesize\ttfamily void Website\+Editor\+::display\+Tool\+Tip (\begin{DoxyParamCaption}\item[{QString const \&}]{tool\+Tip\+Text }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Displays a tooltip with the specified {\ttfamily tool\+Tip\+Text} at the current cursor position.
+
+
+\begin{DoxyParams}{Parameters}
+{\em tool\+Tip\+Text} & The text to be displayed in the tooltip. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classWebsiteEditor_aec2ab02b9b75330f858357fe40873908}\label{classWebsiteEditor_aec2ab02b9b75330f858357fe40873908} 
+\index{WebsiteEditor@{WebsiteEditor}!hideToolTip@{hideToolTip}}
+\index{hideToolTip@{hideToolTip}!WebsiteEditor@{WebsiteEditor}}
+\doxysubsubsection{\texorpdfstring{hideToolTip}{hideToolTip}}
+{\footnotesize\ttfamily void Website\+Editor\+::hide\+Tool\+Tip (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Hides the currently displayed tooltip. \Hypertarget{classWebsiteEditor_aa305ff12c017fc9a9a51a498ea05df75}\label{classWebsiteEditor_aa305ff12c017fc9a9a51a498ea05df75} 
+\index{WebsiteEditor@{WebsiteEditor}!toggleView@{toggleView}}
+\index{toggleView@{toggleView}!WebsiteEditor@{WebsiteEditor}}
+\doxysubsubsection{\texorpdfstring{toggleView}{toggleView}}
+{\footnotesize\ttfamily void Website\+Editor\+::toggle\+View (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+Toggles between the web view and the editing view in the \doxylink{classWebsiteEditor}{Website\+Editor}. 
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/\+Edit\+Menu/Website\+Editor.\+hpp\item 
+sources/\+Edit\+Menu/Website\+Editor.\+cpp\end{DoxyCompactItemize}

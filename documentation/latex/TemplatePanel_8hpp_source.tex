@@ -1,0 +1,45 @@
+\hypertarget{TemplatePanel_8hpp_source}{}\doxysection{Template\+Panel.\+hpp}
+\label{TemplatePanel_8hpp_source}\index{includes/Global/TemplatePanel.hpp@{includes/Global/TemplatePanel.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ TEMPLATEPANEL\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ TEMPLATEPANEL\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}libraries.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classNewProjectWidget}{NewProjectWidget}};}
+\DoxyCodeLine{00008\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classElementPreview}{ElementPreview}};}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ :\ \textcolor{keyword}{public}\ QWidget}
+\DoxyCodeLine{00011\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ Q\_OBJECT}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keyword}{explicit}\ \mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}(QString\ \textcolor{keyword}{const}\&,\ uint,\ \mbox{\hyperlink{classNewProjectWidget}{NewProjectWidget}}*);}
+\DoxyCodeLine{00016\ \ \ \ \ \mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}(\mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}(\mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00018\ \ \ \ \ \mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \&\ operator=(\mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \textcolor{keyword}{const}\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00019\ \ \ \ \ \mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \&\ operator=(\mbox{\hyperlink{classTemplatePanel}{TemplatePanel}}\ \&\&)\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{classTemplatePanel}{\string~TemplatePanel}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \ \ \ \ QString\ \mbox{\hyperlink{classTemplatePanel_a446378dea0b087dfe21aca6d6e73efcb}{templateName}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \textcolor{keyword}{private}\ slots:}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ selectTemplate(QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{void}\ addElementPreview(QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&,\ QString\ \textcolor{keyword}{const}\&);}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ addTemplates();}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{classNewProjectWidget}{NewProjectWidget}}\ *\_newProjectWidget;}
+\DoxyCodeLine{00032\ \ \ \ \ QGridLayout\ *\_mainLayout;}
+\DoxyCodeLine{00033\ \ \ \ \ QString\ \_customTemplatesPath;}
+\DoxyCodeLine{00034\ \ \ \ \ QString\ \_selected;}
+\DoxyCodeLine{00035\ \ \ \ \ uint\ \_maxCol;}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

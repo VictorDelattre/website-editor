@@ -1,0 +1,117 @@
+Restrictive Source-Available License — Victor Delattre (RSAL-VD-1.0)
+Copyright © 2025 Victor Delattre. All rights reserved.
+
+This is a restrictive source-available license. It is NOT an open-source license.
+If you require permissions beyond those granted herein, contact the Licensor to request a special agreement
+(see §14 “Special Agreements and Contact”).
+
+1. Definitions
+   1.1 “Product” means all material provided by the Licensor in this repository, including without limitation:
+       source code, object code, binaries, release packages, build scripts, configuration files, assets
+       (such as models, textures, audio, fonts), documentation, data sets, examples, diagrams, and media.
+       Product does not include Third-Party Components as defined in §8.
+   1.2 “Licensor” means Victor Delattre.
+   1.3 “You” means any individual or legal entity exercising permissions under this License.
+   1.4 “Personal Use” means use by a natural person for private, non-commercial purposes.
+   1.5 “Internal Evaluation Use” means use by an organization strictly for testing, review, or
+       non-production evaluation on its own systems, without providing the Product (or access to it) to
+       customers, the public, or third parties, and without deriving revenue therefrom.
+   1.6 “Make Available” means to copy, distribute, publish, host, mirror, sell, rent, lease, sublicense,
+       provide access to (including over a network, as a service, or behind an API), or otherwise
+       provide the Product or any part of it to any third party, whether modified or unmodified.
+
+2. Grant of Permission (View, Local Copy, Run; Non-Commercial; No Redistribution)
+   Subject to your full compliance with this License, the Licensor grants You a limited, revocable,
+   non-exclusive, non-transferable, non-sublicensable license to:
+   (a) view the Product;
+   (b) make local copies as are technically necessary to build and run the Product;
+   (c) build, compile, and run the Product for Personal Use or Internal Evaluation Use only; and
+   (d) create private, local modifications for the same permitted uses, provided such modifications are
+       never Made Available.
+
+3. Prohibitions
+   You shall NOT:
+   (a) Make Available the Product, in whole or in part, whether modified or unmodified. This includes,
+       without limitation, public or private re-hosting, public forks or mirrors, uploads to package
+       registries or app stores, inclusion in other products, or offering the Product as a service (SaaS).
+   (b) use the Product for any Commercial Use, production use, client-facing use, or revenue-generating
+       activity of any kind, except as expressly permitted in §2.
+   (c) provide, advertise, or perform paid or remunerated services whose primary purpose is the
+       distribution, installation, configuration, hosting, support, or maintenance of the Product or
+       any derivative thereof, without the Licensor’s prior written permission.
+   (d) sublicense, assign, or transfer any rights under this License.
+   (e) remove, alter, or obscure any notices (including copyright, license, attribution, or trademarks).
+   (f) circumvent or attempt to circumvent technical or access controls put in place by the Licensor.
+
+   Nothing in this License is intended to limit any rights You cannot contractually waive under
+   applicable law (e.g., mandatory “fair use” / “fair dealing”).
+
+4. Linking Allowed; No Re-Hosting
+   You may share a URL linking to this repository. You may not re-host or otherwise Make Available the
+   Product elsewhere.
+
+5. Private Modifications
+   Any modifications You create must remain private and local for the uses permitted in §2. All such
+   modifications remain subject to this License and may not be Made Available.
+
+6. Issues, Feedback, and Submissions
+   The Licensor does not undertake to review, accept, or respond to issues or submissions. The Licensor
+   may ignore, close, or delete issues or submissions at their sole discretion and without notice.
+   If You submit feedback, patches, pull requests, or other materials (“Submissions”), You:
+   (a) represent that You have the rights necessary to grant §6(b); and
+   (b) grant the Licensor a perpetual, irrevocable, worldwide, royalty-free, transferable license to use,
+       reproduce, modify, create derivative works from, perform, display, sublicense, and Make Available
+       such Submissions for any purpose, with no obligation to credit, compensate, or accept them.
+
+7. Trademarks
+   This License does not grant rights to use the Licensor’s name, logos, or trademarks, except for
+   truthful, incidental reference.
+
+8. Third-Party Components
+   Files or materials in this repository identified as third-party software, libraries, tools, or assets
+   (“Third-Party Components”) are governed by their own licenses. Those licenses control Your use of the
+   corresponding Third-Party Components. No rights are granted hereunder with respect to Third-Party Components.
+
+9. Reservation of Rights; No Implied Licenses; No Patent License
+   Except for the limited permissions expressly granted in §2, all rights are reserved by the Licensor.
+   No implied licenses are granted under any theory. No patent rights are granted or implied by this License.
+
+10. No Warranty
+   THE PRODUCT IS PROVIDED “AS IS” AND “AS AVAILABLE,” WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING, WITHOUT LIMITATION, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+   NON-INFRINGEMENT, TITLE, QUALITY, ACCURACY, OR THAT THE PRODUCT WILL BE ERROR-FREE OR SECURE.
+
+11. Limitation of Liability
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY
+   DAMAGES OF ANY KIND, WHETHER DIRECT, INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE,
+   OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, BUSINESS INTERRUPTION, OR OTHER COMMERCIAL DAMAGES
+   OR LOSSES, ARISING OUT OF OR IN CONNECTION WITH THIS LICENSE OR THE PRODUCT, HOWEVER CAUSED, WHETHER IN
+   CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR OTHERWISE, EVEN IF THE LICENSOR HAS BEEN
+   ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OR LIMITATION
+   OF CERTAIN DAMAGES; IN SUCH CASES, THIS §11 APPLIES TO THE FULLEST EXTENT PERMITTED BY LAW.
+
+12. Termination
+   This License terminates automatically upon Your breach. Upon termination, You must cease all use of
+   the Product and destroy all local copies and private modifications. Termination is without prejudice to
+   any other rights or remedies the Licensor may have. The Licensor may remove or change access to the
+   repository at any time; such removal does not waive any prior breach.
+
+13. Updates and New Versions
+   The Licensor may release the Product (including future versions) under different terms. This License
+   applies only to the version of the Product to which it is attached.
+
+14. Special Agreements and Contact
+   If You require rights beyond those granted here (including but not limited to redistribution,
+   commercial use, production use, or remunerated services), contact the Licensor to seek a separate
+   written agreement using the contact details provided in the repository (e.g., email in the README).
+   The Licensor may grant or refuse any request at their sole discretion.
+
+15. Miscellaneous
+   15.1 No Waiver. Failure to enforce any provision is not a waiver of future enforcement.
+   15.2 Severability. If any provision is held unenforceable, the remainder shall remain in effect.
+   15.3 Entire Agreement. This License constitutes the entire agreement between You and the Licensor
+        concerning the Product and supersedes all prior or contemporaneous understandings on that subject.
+   15.4 Assignment. You may not assign or transfer this License or any rights hereunder without the
+        Licensor’s prior written consent; any attempted assignment is void.
+
+END OF TERMS

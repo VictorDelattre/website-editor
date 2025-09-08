@@ -1,0 +1,89 @@
+\hypertarget{classTemplatePanel}{}\doxysection{Template\+Panel Class Reference}
+\label{classTemplatePanel}\index{TemplatePanel@{TemplatePanel}}
+
+
+The \doxylink{classTemplatePanel}{Template\+Panel} class represents a panel for displaying templates.  
+
+
+
+
+Inheritance diagram for Template\+Panel\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=189pt]{classTemplatePanel__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Template\+Panel\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=189pt]{classTemplatePanel__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classTemplatePanel_a3896c243f3cf68815aaa5e74fe4dcee6}{Template\+Panel}} (QString const \&, uint, \mbox{\hyperlink{classNewProjectWidget}{New\+Project\+Widget}} $\ast$)
+\item 
+\Hypertarget{classTemplatePanel_a61c09a0a5e172cad3ca8cc681aad3180}\label{classTemplatePanel_a61c09a0a5e172cad3ca8cc681aad3180} 
+{\bfseries Template\+Panel} (\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} const \&)=delete
+\item 
+\Hypertarget{classTemplatePanel_a778042e8bd337a2686b35f68aaa70a2a}\label{classTemplatePanel_a778042e8bd337a2686b35f68aaa70a2a} 
+{\bfseries Template\+Panel} (\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} \&\&)=delete
+\item 
+\Hypertarget{classTemplatePanel_a95784f24dab5814416229d35419fbc86}\label{classTemplatePanel_a95784f24dab5814416229d35419fbc86} 
+\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} \& {\bfseries operator=} (\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} const \&)=delete
+\item 
+\Hypertarget{classTemplatePanel_ae5000d6d89bf4060afacde3370ece188}\label{classTemplatePanel_ae5000d6d89bf4060afacde3370ece188} 
+\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} \& {\bfseries operator=} (\mbox{\hyperlink{classTemplatePanel}{Template\+Panel}} \&\&)=delete
+\item 
+QString \mbox{\hyperlink{classTemplatePanel_a446378dea0b087dfe21aca6d6e73efcb}{template\+Name}} () const
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+The \doxylink{classTemplatePanel}{Template\+Panel} class represents a panel for displaying templates. 
+
+The \doxylink{classTemplatePanel}{Template\+Panel} class provides a panel for displaying templates. It is used in the context of creating a new project to allow the user to select a template for the project. The panel displays template previews with titles and descriptions, and allows the user to select a template by clicking on a preview. 
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classTemplatePanel_a3896c243f3cf68815aaa5e74fe4dcee6}\label{classTemplatePanel_a3896c243f3cf68815aaa5e74fe4dcee6} 
+\index{TemplatePanel@{TemplatePanel}!TemplatePanel@{TemplatePanel}}
+\index{TemplatePanel@{TemplatePanel}!TemplatePanel@{TemplatePanel}}
+\doxysubsubsection{\texorpdfstring{TemplatePanel()}{TemplatePanel()}}
+{\footnotesize\ttfamily Template\+Panel\+::\+Template\+Panel (\begin{DoxyParamCaption}\item[{QString const \&}]{custom\+Templates\+Path,  }\item[{uint}]{max\+Col,  }\item[{\mbox{\hyperlink{classNewProjectWidget}{New\+Project\+Widget}} $\ast$}]{new\+Project\+Widget }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+Constructs a \doxylink{classTemplatePanel}{Template\+Panel} object with the given {\ttfamily custom\+Templates\+Path}, {\ttfamily max\+Col}, and {\ttfamily new\+Project\+Widget}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em custom\+Templates\+Path} & The path to the directory containing custom templates. \\
+\hline
+{\em max\+Col} & The maximum number of columns for displaying templates. \\
+\hline
+{\em new\+Project\+Widget} & The parent \doxylink{classNewProjectWidget}{New\+Project\+Widget}. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classTemplatePanel_a446378dea0b087dfe21aca6d6e73efcb}\label{classTemplatePanel_a446378dea0b087dfe21aca6d6e73efcb} 
+\index{TemplatePanel@{TemplatePanel}!templateName@{templateName}}
+\index{templateName@{templateName}!TemplatePanel@{TemplatePanel}}
+\doxysubsubsection{\texorpdfstring{templateName()}{templateName()}}
+{\footnotesize\ttfamily QString Template\+Panel\+::template\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+Returns the name of the selected template.
+
+\begin{DoxyReturn}{Returns}
+The name of the selected template. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+includes/\+Global/Template\+Panel.\+hpp\item 
+sources/\+Global/Template\+Panel.\+cpp\end{DoxyCompactItemize}

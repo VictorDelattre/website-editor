@@ -1,0 +1,102 @@
+\hypertarget{libraries_8hpp_source}{}\doxysection{libraries.\+hpp}
+\label{libraries_8hpp_source}\index{includes/libraries.hpp@{includes/libraries.hpp}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ LIBRARIES\_HPP}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ LIBRARIES\_HPP}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{comment}{//\ Include\ std\ libraries}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ Include\ Qt\ libraries}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <QtCore/QParallelAnimationGroup>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <QtCore/QPropertyAnimation>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <QtCore/QXmlStreamReader>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <QtCore/QMimeData>}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <QtCore/QSettings>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <QtCore/QDebug>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <QtCore/QEvent>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <QtCore/QDir>}}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{preprocessor}{\#include\ <QtGui/QDragEnterEvent>}}
+\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#include\ <QtGui/QStaticText>}}
+\DoxyCodeLine{00021\ \textcolor{preprocessor}{\#include\ <QtGui/QHelpEvent>}}
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#include\ <QtGui/QPainter>}}
+\DoxyCodeLine{00023\ \textcolor{preprocessor}{\#include\ <QtGui/QDrag>}}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{preprocessor}{\#include\ <QtWebEngineWidgets/QWebEngineSettings>}}
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#include\ <QtWebEngineWidgets/QWebEngineView>}}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \textcolor{preprocessor}{\#include\ <QtWidgets/QStyledItemDelegate>}}
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#include\ <QtWidgets/QStackedLayout>}}
+\DoxyCodeLine{00030\ \textcolor{preprocessor}{\#include\ <QtWidgets/QApplication>}}
+\DoxyCodeLine{00031\ \textcolor{preprocessor}{\#include\ <QtWidgets/QColorDialog>}}
+\DoxyCodeLine{00032\ \textcolor{preprocessor}{\#include\ <QtWidgets/QStyleOption>}}
+\DoxyCodeLine{00033\ \textcolor{preprocessor}{\#include\ <QtWidgets/QDockWidget>}}
+\DoxyCodeLine{00034\ \textcolor{preprocessor}{\#include\ <QtWidgets/QFileDialog>}}
+\DoxyCodeLine{00035\ \textcolor{preprocessor}{\#include\ <QtWidgets/QFormLayout>}}
+\DoxyCodeLine{00036\ \textcolor{preprocessor}{\#include\ <QtWidgets/QGridLayout>}}
+\DoxyCodeLine{00037\ \textcolor{preprocessor}{\#include\ <QtWidgets/QHBoxLayout>}}
+\DoxyCodeLine{00038\ \textcolor{preprocessor}{\#include\ <QtWidgets/QHeaderView>}}
+\DoxyCodeLine{00039\ \textcolor{preprocessor}{\#include\ <QtWidgets/QMainWindow>}}
+\DoxyCodeLine{00040\ \textcolor{preprocessor}{\#include\ <QtWidgets/QMessageBox>}}
+\DoxyCodeLine{00041\ \textcolor{preprocessor}{\#include\ <QtWidgets/QPushButton>}}
+\DoxyCodeLine{00042\ \textcolor{preprocessor}{\#include\ <QtWidgets/QScrollArea>}}
+\DoxyCodeLine{00043\ \textcolor{preprocessor}{\#include\ <QtWidgets/QTreeWidget>}}
+\DoxyCodeLine{00044\ \textcolor{preprocessor}{\#include\ <QtWidgets/QToolButton>}}
+\DoxyCodeLine{00045\ \textcolor{preprocessor}{\#include\ <QtWidgets/QVBoxLayout>}}
+\DoxyCodeLine{00046\ \textcolor{preprocessor}{\#include\ <QtWidgets/QCheckBox>}}
+\DoxyCodeLine{00047\ \textcolor{preprocessor}{\#include\ <QtWidgets/QComboBox>}}
+\DoxyCodeLine{00048\ \textcolor{preprocessor}{\#include\ <QtWidgets/QLineEdit>}}
+\DoxyCodeLine{00049\ \textcolor{preprocessor}{\#include\ <QtWidgets/QTextEdit>}}
+\DoxyCodeLine{00050\ \textcolor{preprocessor}{\#include\ <QtWidgets/QMenuBar>}}
+\DoxyCodeLine{00051\ \textcolor{preprocessor}{\#include\ <QtWidgets/QToolBar>}}
+\DoxyCodeLine{00052\ \textcolor{preprocessor}{\#include\ <QtWidgets/QToolTip>}}
+\DoxyCodeLine{00053\ \textcolor{preprocessor}{\#include\ <QtWidgets/QWidget>}}
+\DoxyCodeLine{00054\ \textcolor{preprocessor}{\#include\ <QtWidgets/QFrame>}}
+\DoxyCodeLine{00055\ \textcolor{preprocessor}{\#include\ <QtWidgets/QLabel>}}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \textcolor{preprocessor}{\#include\ <QtWidgets/QDoubleSpinBox>}}
+\DoxyCodeLine{00058\ \textcolor{preprocessor}{\#include\ <QtWidgets/QDateEdit>}}
+\DoxyCodeLine{00059\ \textcolor{preprocessor}{\#include\ <QtWidgets/QRadioButton>}}
+\DoxyCodeLine{00060\ \textcolor{preprocessor}{\#include\ <QtWidgets/QTableWidget>}}
+\DoxyCodeLine{00061\ \textcolor{preprocessor}{\#include\ <QtWidgets/QTableWidgetItem>}}
+\DoxyCodeLine{00062\ \textcolor{preprocessor}{\#include\ "{}QtWidgets/QButtonGroup"{}}}
+\DoxyCodeLine{00063\ }
+\DoxyCodeLine{00064\ \textcolor{comment}{//\ Declare\ usings}}
+\DoxyCodeLine{00065\ \textcolor{keyword}{using\ }uint\ =\ \textcolor{keywordtype}{unsigned}\ int;}
+\DoxyCodeLine{00066\ }
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \textcolor{comment}{//\ Declare\ structs}}
+\DoxyCodeLine{00069\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structElement}{Element}}\ \{}
+\DoxyCodeLine{00070\ \ \ \ \ QString\ nameID;}
+\DoxyCodeLine{00071\ \ \ \ \ QString\ name;}
+\DoxyCodeLine{00072\ \ \ \ \ QString\ description;}
+\DoxyCodeLine{00073\ \};}
+\DoxyCodeLine{00074\ }
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \textcolor{comment}{//\ Declare\ enums}}
+\DoxyCodeLine{00077\ \textcolor{keyword}{enum\ class}\ Theme\ \{}
+\DoxyCodeLine{00078\ \ \ \ \ DARK,}
+\DoxyCodeLine{00079\ \ \ \ \ LIGHT}
+\DoxyCodeLine{00080\ \};}
+\DoxyCodeLine{00081\ }
+\DoxyCodeLine{00082\ \textcolor{keyword}{enum\ class}\ ElementType\ \{}
+\DoxyCodeLine{00083\ \ \ \ \ NONE,}
+\DoxyCodeLine{00084\ \ \ \ \ PARAGRAPH,}
+\DoxyCodeLine{00085\ \ \ \ \ TITLE,}
+\DoxyCodeLine{00086\ \ \ \ \ BUTTON,}
+\DoxyCodeLine{00087\ \ \ \ \ INPUT,}
+\DoxyCodeLine{00088\ \ \ \ \ IMAGE,}
+\DoxyCodeLine{00089\ \ \ \ \ VIDEO,}
+\DoxyCodeLine{00090\ \ \ \ \ AUDIO,}
+\DoxyCodeLine{00091\ \ \ \ \ TABLE,}
+\DoxyCodeLine{00092\ \ \ \ \ CALENDAR}
+\DoxyCodeLine{00093\ \};}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
